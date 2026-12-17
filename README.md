@@ -62,6 +62,7 @@ I enjoy photographing sunsets, nature, landscapes, city streets, and everyday mo
 
 ## 🌐 Connect
 
+- **Resume:** [View my resume](https://flowcv.com/resume/5jf56fgivpi4)
 - **LinkedIn:** [in/moathalomari](https://www.linkedin.com/in/moathalomari)
 - **Instagram:** [moath.alomari](https://www.instagram.com/Moath.alomari)
 - **Pexels:** [Moath AlOmari](https://www.pexels.com/@moath-alomari-118165794/)
