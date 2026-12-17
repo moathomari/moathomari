@@ -1,36 +1,69 @@
-# Moath Omari
+# Moath AlOmari
 
-👋 Greetings! I'm Moath Omari, a Professional Quality Assurance Engineer @ [LEADTOOLS](https://www.leadtools.com/) 🧪🛠️
+**Senior QA Engineer | Senior Test Engineer**  
+Amman, Jordan · [LinkedIn](https://www.linkedin.com/in/moathalomari)
 
+Senior QA professional with **10+ years of experience** testing web, mobile, and desktop software. Experienced in manual, API, functional, regression, integration, exploratory, smoke, and UAT testing. Skilled in REST API validation, defect investigation, test planning, and collaborating with Agile teams to support reliable releases.
 
-### 🔧 Skills & Expertise 🔬
+## Professional Experience
 
-- **Manual Testing**: Techniques, Design, and Exploratory ✅
-- **Automated Testing**: Concept, Best Tools, API 🔀
-- **Test Planning**:  Plans, Strategies, Documentation. 📋
-- **Defect Tracking**: Defect, Identify, Report 📎
-- **CI/CD Integration**: Prepare, Deployment, Processes 🔁
-- **Agile Methodology**: Daily stand-ups, and sprint planning. ⚙
-- **Cross-Browser Testing**: Compatibility, Performance, Platforms. 💠
+### Senior Test Engineer — Nortal
+*April 2026 – November 2026*
 
+- Test healthcare and government services built on the Accela Civic Platform for Abu Dhabi government entities.
+- Perform end-to-end, functional, regression, integration, exploratory, smoke, and UAT testing.
+- Validate REST APIs with Postman and verify data using SQL.
+- Track defects and test evidence in Azure DevOps.
+- Test integrations between Accela, TAMM, internal government systems, and external platforms.
+- Collaborate with business analysts, developers, and stakeholders on requirements, test coverage, and release validation.
 
-### Learning 📚💻
+### Quality Assurance Engineer — LEADTOOLS
+*March 2015 – April 2025*
 
-I'm always eager to learn and stay updated with the latest trends in QA and Software.
+- Tested software across web, mobile, and desktop platforms, including backend and API functionality.
+- Designed and performed functional, regression, and exploratory tests.
+- Used Postman to validate REST endpoints, responses, and error handling.
+- Created and maintained UI automation scripts with Selenium.
+- Investigated mobile issues using device logs and debugging.
+- Worked with developers and project managers to refine requirements and improve test coverage.
 
+## QA Skills
 
-## About Me 🌲🌇
+- Manual and exploratory testing
+- API testing and REST validation
+- Functional, regression, integration, smoke, and UAT testing
+- Cross-platform testing: web, mobile, and desktop
+- Test planning, test case design, and requirements analysis
+- Defect reporting, investigation, and verification
+- SQL and data validation
+- Agile and Scrum collaboration
+- Release validation and test documentation
 
-📷 Beyond the realm of QA, I'm an avid photographer capturing the enchanting moments of sunsets, the serenity of nights, the wonders of nature, the beauty of landscapes, the stories of streets, and the reels of life.
+## Tools & Technologies
 
+**Postman · Azure DevOps · Selenium · Playwright · SQL Server · Jira · Docker · Android · iOS · Windows · macOS**
 
-## Connect with Me 🌐
+## Domains
 
-- **LinkedIn**: [in/moathalomari](https://www.linkedin.com/in/moathalomari) 
-- **Instagram**: [moath.alomari](https://www.instagram.com/Moath.alomari) 
-- **YouTube**: [@naturalpixelsofficial](https://www.YouTube.com/@naturalpixelsofficial)
-- **Pexels**: [Moath AlOmari](https://www.pexels.com/@moath-alomari-118165794/)
+Healthcare · Government and e-services · Web applications · Mobile applications · Software development · Document management · SDKs · System integration
 
+## Education
 
-Moath Omari © Amman, Jordan 🌍
-**9️⃣ 6️⃣ 2️⃣**
+**B.Sc. in Computer Engineering**  
+Al-Hussein Bin Talal University
+
+## Languages
+
+Arabic — Native · English — Professional
+
+## Beyond QA
+
+📷 I enjoy photographing sunsets, nature, landscapes, city streets, and everyday moments.
+
+## Connect
+
+- **LinkedIn:** [in/moathalomari](https://www.linkedin.com/in/moathalomari)
+- **Instagram:** [moath.alomari](https://www.instagram.com/Moath.alomari)
+- **Pexels:** [Moath AlOmari](https://www.pexels.com/@moath-alomari/)
+
+**Amman, Jordan 🇯🇴**
